@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-TivScraper",
+            "request": "launch",
+            "mainClass": "api.scrapping.tiv_tecngest.TivTecngestApplication",
+            "projectName": "tiv-tecngest",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
